@@ -26,7 +26,7 @@
 - Trường hợp xấu nhất: O(n).
 
 ## Lưu ý
-Sử dụng `break` để thoát vòng lặp ngay khi tìm thấy phần tử, tránh tăng sai chỉ số `i` ở 
+Sử dụng `break` để thoát vòng lặp ngay khi tìm thấy phần tử, tránh tăng sai chỉ số `i` và đồng thời phần dưới là 1 mã code là cách khác của hướng dẫn từ thầy và bạn cùng lớp 
 ```c
 while (i < n && timthay == false)
     {
