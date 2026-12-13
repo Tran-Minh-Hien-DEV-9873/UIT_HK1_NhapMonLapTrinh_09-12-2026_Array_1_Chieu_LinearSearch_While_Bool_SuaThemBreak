@@ -27,6 +27,7 @@
 
 ## Lưu ý
 Sử dụng `break` để thoát vòng lặp ngay khi tìm thấy phần tử, tránh tăng sai chỉ số `i` ở 
+```c
 while (i < n && timthay == false)
     {
       // bổ sung thêm 
@@ -37,3 +38,4 @@ while (i < n && timthay == false)
         }
            i++;
     }
+```
